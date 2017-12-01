@@ -10,7 +10,7 @@ For the above problem i used heroku cloud platform for deploying the nodejs mash
 
 i just created a sample application using nodejs,
 
-> ## ![](https://github.comapraharsha/CS5551_mourya-praharsha-bobbili_labassignments10/blob/master/documentation/Screenshot%20(9).png)/moury
+> ## ![](https://github.comapraharsha/CS5551_mourya-praharsha-bobbili_labassignments10/blob/master/documentation/Screenshot%20(9).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments10/blob/master/documentation/Screenshot%20(2).png)
 
