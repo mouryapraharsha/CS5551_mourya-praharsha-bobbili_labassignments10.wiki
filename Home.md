@@ -40,6 +40,6 @@ this is the result from cmd
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments10/blob/master/documentation/Screenshot%20(3).png)
 
 
-the link of my problem given is
+the link of my final result is
 
 https://infinite-brushlands-85422.herokuapp.com/
